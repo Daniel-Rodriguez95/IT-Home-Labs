@@ -1,6 +1,6 @@
 # IT Home Labs
 
-Hands-on IT support labs built in Microsoft Azure by Daniel Rodriguez. Each lab is a step-by-step walkthrough with screenshots, covering the everyday work of a help desk or desktop support technician: managing users in Active Directory, applying Group Policy, controlling file share access, troubleshooting DNS and network traffic, and running a ticketing system.
+Hands-on IT support labs built in Microsoft Azure by me, Daniel Rodriguez. Each lab is a step-by-step walkthrough with screenshots, covering the everyday work of a help desk or desktop support technician: managing users in Active Directory, applying Group Policy, controlling file share access, troubleshooting DNS and network traffic, and running a ticketing system.
 
 **Environments:** Microsoft Azure (Virtual Machines, Virtual Networks, Network Security Groups), Windows Server 2025, Windows 11 Pro, Ubuntu Linux
 **Languages:** PowerShell
